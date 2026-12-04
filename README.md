@@ -1,24 +1,20 @@
 # Primalbound World — Windows playtest
 
-Official desktop playtest downloads. The verified Windows playtest is available below.
+Official desktop playtest files for Primalbound World.
 
-## Download
+## Downloads
 
-- [Download for Windows](https://github.com/Goofylagaming/primalbound-downloads/releases/latest/download/PrimalboundWorld-Windows.zip)
-- [Latest release and checksum](https://github.com/Goofylagaming/primalbound-downloads/releases/latest)
+Public listing of the Windows playtest is paused. Existing installed copies can still use Check for Updates in the launcher.
 
 ## Play
 
-1. Download the Windows ZIP.
-2. Extract the entire ZIP to a folder.
-3. Run `PrimalboundWorld.exe`.
-4. Read `PLAYTEST.txt` for controls, save migration and known limits.
+If you already have the playtest installed, run `PrimalboundLauncher.exe` from your existing folder. Read `PLAYTEST.txt` for controls, save migration and known limits.
 
-No Godot installation or GitHub account is needed to download a published build. This is a development playtest.
+No Godot installation or GitHub account is needed to play an already installed build. This is a development playtest.
 
 ## Updates
 
-The download link stays the same. Only builds that pass both source and packaged Windows verification are eligible for publication. If a new build fails, the previous verified download stays available. Download and extract the new version when you want to update; installed copies do not update themselves.
+Installed copies can check for verified updates in the launcher. Updating is optional: Play Current Version remains available if you want to keep playing the build you already have. Only builds that pass both source and packaged Windows verification are offered. If a new build fails, the previous verified update stays available.
 
 ## Feedback
 
